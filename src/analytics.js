@@ -11,7 +11,7 @@ const { format } = require('date-fns/format')
 const calcPercent = require('calc-percent')
 const humanNumber = require('human-number')
 const prettyBytes = require('pretty-bytes')
-const got = require('got')
+const { default: got } = require('got')
 
 const { ZONE_ID, X_AUTH_EMAIL, X_AUTH_KEY, HISTORY_MONTHS = 12 } = process.env
 
