@@ -1,5 +1,7 @@
 'use strict'
 
+process.env.ZONE_ID = 'microlink.io,abc123'
+
 const test = require('ava').default
 
 const { getMonthKey, getQuarterKey, parseZones } = require('../src/analytics')
